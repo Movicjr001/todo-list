@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Practice - To Do List</title>
+  <link rel="stylesheet" href="./todo.css">
+  <style>
+    .error { color: red; }
+    .done { text-decoration: line-through; color: green; }
+    .completed {background-color: green; color: white;}
+    button { margin-left: 10px; }
+
+  </style>
+</head>
+<body class="gle">
+  <h1>My To‑Do List</h1>
+  
+  <form id="todoForm">
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button type="submit">Add Task</button>
+  </form>
+  
+  <p id="errorText"></p>
+  
+  <ul  id="taskList"></ul>
+  
+
+
+  <script src="./script.js"></script>
+</body>
+</html>

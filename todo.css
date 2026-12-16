@@ -1,0 +1,15 @@
+.gle{
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+   padding-bottom: 100px;
+    display: flex;
+    flex-direction:column ;
+    background-color: grey;
+     
+    height: 100vh;
+    font-size: xx-large;
+   
+
+    
+}
